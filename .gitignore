@@ -1,0 +1,7 @@
+data/
+runs/
+output/
+__pycache__/
+*.pt
+*.onnx
+yolov8n_int8_openvino_model/
