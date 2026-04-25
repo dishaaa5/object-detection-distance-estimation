@@ -105,8 +105,10 @@ Detection on street photo:
 - Ultralytics YOLOv8 | ONNX | ONNXRuntime | OpenVINO
 
 ---
-
 ## Contact Information
+
 **Name:** Disha
+
 **Phone:** +91 9034413407
+
 **Email:** onlydishaa@gmail.com
