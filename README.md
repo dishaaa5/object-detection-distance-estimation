@@ -92,7 +92,10 @@ python optimize.py --benchmark --weights yolov8n.pt
 ---
 
 ## Sample Output
-Detection on street photo:
+Detection on street photo with distance estimation:
+
+![Detection Result](result.jpg)
+
 - Person, 8.5m
 - Person, 8.17m
 - Truck, 23.96m
